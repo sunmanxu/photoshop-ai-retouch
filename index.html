@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>AI 选区重绘</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="head">
+      <div class="brand">AI 选区重绘</div>
+      <button class="gear" id="btnGear">设置</button>
+    </header>
+
+    <main class="chat" id="chat"></main>
+
+    <footer class="foot">
+      <div class="tools">
+        <button class="chip" id="btnRead">读取选区</button>
+        <button class="chip" id="btnAgain">重读</button>
+        <span class="grow"></span>
+        <button class="chip" id="btnClear">清空</button>
+      </div>
+      <div class="editor">
+        <textarea id="input" rows="2" placeholder="描述你想怎么改这块区域……"></textarea>
+        <button id="btnSend">发送</button>
+      </div>
+      <div class="hint">Ctrl + Enter 发送　·　选区改了记得点「重读」</div>
+    </footer>
+  </div>
+
+  <div class="mask hide" id="mask"></div>
+  <section class="sheet hide" id="sheet">
+    <h3>设置</h3>
+
+    <div class="field">
+      <label>服务商</label>
+      <div class="segs" id="segProvider"></div>
+    </div>
+
+    <div class="field">
+      <label>API Key</label>
+      <input id="fKey" type="text" spellcheck="false" />
+    </div>
+
+    <div class="field">
+      <label>模型名</label>
+      <input id="fModel" type="text" spellcheck="false" />
+    </div>
+
+    <div class="field hide" id="rowEndpoint">
+      <label>接口地址</label>
+      <input id="fEndpoint" type="text" spellcheck="false" />
+    </div>
+
+    <div class="field">
+      <label>发送尺寸上限（像素）</label>
+      <input id="fMax" type="text" spellcheck="false" />
+    </div>
+
+    <div class="actions">
+      <button class="btn ghost" id="btnCancel">取消</button>
+      <button class="btn primary" id="btnSave">保存</button>
+    </div>
+  </section>
+
+  <script src="CSInterface.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
